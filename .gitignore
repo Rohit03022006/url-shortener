@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+/jspm_packages/
+/.npm
+
+# Compilation artifacts
+/npm-debug.log
+*.tsbuildinfo
+.eslintcache
+
+# Environment
+.env
+.env.development
+.env.production
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
